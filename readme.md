@@ -257,6 +257,8 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 - [SemGrep](https://semgrep.dev/) - _r2c_ - Semgrep is a fast, open-source, static analysis tool that finds bugs and enforces code standards at editor, commit, and CI time.
 - [SonarLint](https://www.sonarlint.org/) - _SonarSource_ - An IDE plugin that highlights potential security security issues, code quality issues and bugs. 
 - [SonarQube](https://www.sonarqube.org/) - _SonarSource_ - Scan code for security and quality issues with support for a wide variety of languages.
+- [Auditor Core](https://github.com/DataWizual/auditor-core-technical-overview) - _DataWizual_ - Deterministic security audit engine with 11 detection engines (SAST, secrets, IaC, supply chain), AI-powered false positive elimination via Gemini/Groq, vulnerability chain analysis, and SOC 2/CIS/ISO 27001 compliance mapping.
+- [Sentinel Core](https://github.com/DataWizual/sentinel-core-technical-overview) - _DataWizual_ - Pre-commit security enforcement gate that blocks vulnerable commits with deterministic ALLOW/BLOCK decisions. Creates GitHub Issues automatically on blocked commits.
 
 <!-- omit in toc -->
 #### C / C++
